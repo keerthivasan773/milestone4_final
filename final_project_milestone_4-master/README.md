@@ -94,7 +94,7 @@ The Automation Test Execution framework is a Java-based application developed to
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/shivam347/final_project_milestone_4
+git clone https://github.com/keerthivasan773/final_project_milestone_4
 cd automation-test-execution-framework
 ```
 

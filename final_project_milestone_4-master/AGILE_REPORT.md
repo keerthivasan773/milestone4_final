@@ -2,7 +2,7 @@
 
 **Project Name:** Automation Test Execution Framework
 
-**Intern:** Shivam Yadav
+**Intern:** Keerthivasan
 
 **Internship Duration:** 05 December 2025 – 28 January 2026 (8 weeks)
 
